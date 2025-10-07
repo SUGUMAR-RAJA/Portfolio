@@ -1,0 +1,109 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: lightcyan;
+  color: #333;
+}
+
+.home-card{
+    min-height: 450px;
+    text-align: center;
+}
+.card {
+text-align : center;
+  background:lightcyan;
+  margin: 30px auto;
+  padding: 30px;
+  max-width: 1000px;
+  border-radius: 12px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+ul{
+    list-style : none;
+}
+h1, h2 {
+  text-align: center;
+  color: #222;
+}
+
+.buttons a {
+  margin: 10px;
+  padding: 10px 20px;
+  background: #2575fc;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+  display: inline-block;
+  transition: background 0.3s ease;
+}
+
+.buttons a:hover {
+  background: #1a5edb;
+}
+
+.icons span {
+  font-size: 24px;
+  margin: 10px;
+}
+
+.project-grid, .skill-grid, .edu-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+.project-card, .edu-card, .skill-box {
+  flex: 1 1 250px;
+  background: #f9f9f9;
+  padding: 20px;
+  border-radius: 10px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project-card:hover, .edu-card:hover, .skill-box:hover {
+  transform: scale(1.03);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.1);
+}
+
+.skill-box.blue { background-color: #e0f0ff; }
+.skill-box.green { background-color: #e0ffe0;}
+.skill-box.lightgreen { background-color: #f0fff0; }
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.contact-form input, .contact-form textarea {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.contact-form button {
+  padding: 10px;
+  background: #2575fc;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  /* 
+   */
+  transition: background 0.3s ease;
+}
+
+.contact-form button:hover {
+  background: #1a5edb;
+}
+
+.footer {
+  text-align: center;
+  background: #222;
+  color: white;
+}
